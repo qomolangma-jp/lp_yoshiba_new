@@ -209,11 +209,11 @@
 
   <!-- =====================================================================
        【モバイル版ファーストビュー ＆ PC版 3】右側：固定メインビジュアル領域
-       PC（1024px以上）: left: calc(88px + 372px) から右端まで画面約66〜68%を固定占有
+       PC（1024px以上）: left: calc(88px + 390px) から右端まで固定占有
        本人画像（mv_yoshiba.png）が右側に堂々と配置される設計
        ===================================================================== -->
   <section aria-label="メインビジュアル"
-           class="relative w-full h-[460px] sm:h-[540px] lg:fixed lg:top-0 lg:right-0 lg:left-[460px] lg:w-auto lg:h-screen hero-canvas-bg overflow-hidden select-none z-10">
+           class="relative w-full h-[460px] sm:h-[540px] lg:fixed lg:top-0 lg:right-0 lg:left-[478px] lg:w-auto lg:h-screen hero-canvas-bg overflow-hidden select-none z-10">
 
     <!-- 1. 本人ポートレート画像（透過PNGを右下に配置） -->
     <img
@@ -338,10 +338,11 @@
 
   <!-- =====================================================================
        【PC版 2】左側（ナビのすぐ右隣）：独立スクロールコンテンツカラム
-       PC（1024px以上）: margin-left: 88px、幅 372px（左端88px＋372px＝460px、画面の左約32%）
+       モバイル・タブレット: 最大幅390px、狭い画面では画面幅に合わせる
+       PC（1024px以上）: margin-left: 88px、幅 390px（左端88px＋390px＝478px）
        小泉氏サイトのエディトリアルな余白と13.5〜14px本文組版を忠実に再現
        ===================================================================== -->
-  <main class="relative z-20 w-full lg:ml-[88px] lg:w-[372px] bg-white lg:border-r border-brand-border min-h-screen">
+  <main class="relative z-20 w-full max-w-[390px] mx-auto lg:ml-[88px] lg:mr-0 lg:w-[390px] bg-white lg:border-r border-brand-border min-h-screen">
 
     <!-- *******************************************************************
          SECTION 1: ご挨拶 (#greeting)
@@ -645,10 +646,10 @@
 
   <!-- =====================================================================
        スクロールカラム右下固定フローティング「↑」トップへ戻る丸ボタン
-       PC版ではスクロールカラムの右下（left: calc(88px + 372px - 54px) = 406px）にピタリと配置
+       PC版ではスクロールカラムの右下（left: calc(88px + 390px - 56px) = 422px）に配置
        ===================================================================== -->
   <button id="back-to-top" aria-label="ページの先頭へ戻る" title="トップへ戻る"
-          class="fixed bottom-5 right-5 lg:right-auto lg:left-[404px] z-40 w-[40px] h-[40px] rounded-full bg-brand-cobalt hover:bg-brand-rose text-white shadow-md flex items-center justify-center opacity-0 pointer-events-none translate-y-2 transition-all duration-300">
+          class="fixed bottom-5 right-5 lg:right-auto lg:left-[422px] z-40 w-[40px] h-[40px] rounded-full bg-brand-cobalt hover:bg-brand-rose text-white shadow-md flex items-center justify-center opacity-0 pointer-events-none translate-y-2 transition-all duration-300">
     <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
       <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/>
     </svg>

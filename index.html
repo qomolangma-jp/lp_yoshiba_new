@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>よしば文悟サポーターズクラブ（吉柴文悟後援会）｜やさしい町に。</title>
+  <meta name="description" content="石川県小松市の「デジタル超進化」を目指す、よしば文悟（吉柴文悟）サポーターズクラブ公式ホームページ。くらし・教育・シニア世代を支える3つのデジタル政策と最新の活動記録。">
+
+  <!-- Google Fonts: Noto Sans JP & Shippori Mincho -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Shippori+Mincho:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#003B82',      /* メイン濃紺 */
+              cobalt: '#28559A',    /* コバルトブルー（丸ナビ・サブアクセント） */
+              rose: '#E05A8D',      /* ローズピンク（アクティブ・CTA・強調） */
+              roseDark: '#C94678',  /* ホバー用深ローズ */
+              blush: '#FCEBF0',     /* ソフトブラッシュピンク */
+              border: '#EADCE2',    /* 繊細なピンクグレー境界線 */
+              railBorder: '#F0DCE4',/* 左ナビレール境界線 */
+              charcoal: '#222222',  /* 見出しチャコール */
+              body: '#262626',      /* 本文チャコール */
+            }
+          },
+          fontFamily: {
+            sans: ['"Noto Sans JP"', '"Hiragino Kaku Gothic ProN"', '"Yu Gothic"', 'sans-serif'],
+            serif: ['"Shippori Mincho"', '"Yu Mincho"', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* 縦書き組版ユーティリティ */
+    .vertical-rl {
+      writing-mode: vertical-rl;
+      text-orientation: upright;
+      font-feature-settings: "vkrn" 1, "vpal" 1;
+    }
+
+    /* 山野氏HP風 リーフ型角丸（入会ボタン・カードアクセント用） */
+    .leaf-btn {
+      border-radius: 24px 6px 24px 6px;
+    }
+    .organic-join-card {
+      border-radius: 16px 52px 16px 16px;
+    }
+
+    /* 小泉氏サイト風のコンパクトで上品なエディトリアル組版 */
+    .editorial-body {
+      font-size: 13.75px;
+      line-height: 1.96;
+      color: #262626;
+      letter-spacing: 0.03em;
+      text-align: justify;
+    }
+
+    /* 左端固定ナビの正円ボタン状態変化 */
+    .circle-nav-btn {
+      width: 62px;
+      height: 62px;
+      border-radius: 9999px;
+      background-color: #28559A;
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.25;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+      box-shadow: 0 3px 10px rgba(0, 59, 130, 0.14);
+    }
+    .circle-nav-btn:hover {
+      background-color: #E05A8D;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 14px rgba(224, 90, 141, 0.32);
+    }
+    .circle-nav-btn.is-active {
+      background-color: #E05A8D;
+      box-shadow: 0 0 0 3px #FCEBF0, 0 6px 15px rgba(224, 90, 141, 0.35);
+    }
+
+    /* モバイルピルナビのアクティブ状態 */
+    .mobile-pill-link.is-active {
+      background-color: #E05A8D;
+      color: #FFFFFF;
+      border-color: #E05A8D;
+    }
+
+    /* 右側メインビジュアル領域のスタジオ背景調和グラデーション */
+    .hero-canvas-bg {
+      background: linear-gradient(100deg, #F3F4F6 0%, #EAECEF 38%, #E2E4E8 100%);
+    }
+
+    /* 縦書きキャッチコピーの可読性サポート */
+    .hero-text-halo {
+      text-shadow: 0 2px 18px rgba(255, 255, 255, 0.95), 0 0 6px rgba(255, 255, 255, 0.95);
+    }
+
+    /* スクロールバーを上品かつ控えめに */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF8F9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D5C5CE;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #28559A;
+    }
+  </style>
+</head>
+<body id="top" class="font-sans bg-white text-brand-body antialiased selection:bg-brand-rose selection:text-white">
+
+  <!-- =====================================================================
+       モバイル・タブレット用 固定コンパクトヘッダー（1023px以下で表示）
+       ===================================================================== -->
+  <header class="lg:hidden sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-brand-railBorder shadow-2xs">
+    <div class="px-4 py-2.5 flex items-center justify-between">
+      <a href="#top" class="flex items-baseline gap-2">
+        <span class="font-serif font-extrabold text-xl text-brand-navy tracking-widest">吉柴文悟</span>
+        <span class="text-[11px] font-bold text-brand-cobalt">よしば文悟後援会（小松市）</span>
+      </a>
+      <button id="mobile-menu-toggle" aria-label="メニューを開閉" aria-expanded="false"
+              class="w-9 h-9 rounded-full bg-brand-cobalt text-white flex items-center justify-center shadow-xs hover:bg-brand-rose transition">
+        <svg id="icon-hamburger" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+        <svg id="icon-close" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- 横スクロール可能なコンパクト丸ピルナビ（モバイルでもワンタップ移動可能） -->
+    <nav aria-label="モバイルセクション移動" class="px-3 pb-2.5 flex items-center gap-1.5 overflow-x-auto no-scrollbar">
+      <a href="#greeting" data-nav="greeting" class="mobile-pill-link shrink-0 px-3 py-1 rounded-full text-[11px] font-bold bg-brand-blush/60 text-brand-navy border border-brand-railBorder transition">ご挨拶</a>
+      <a href="#policy" data-nav="policy" class="mobile-pill-link shrink-0 px-3 py-1 rounded-full text-[11px] font-bold bg-brand-blush/60 text-brand-navy border border-brand-railBorder transition">3つの政策</a>
+      <a href="#activity" data-nav="activity" class="mobile-pill-link shrink-0 px-3 py-1 rounded-full text-[11px] font-bold bg-brand-blush/60 text-brand-navy border border-brand-railBorder transition">活動記録</a>
+      <a href="#profile" data-nav="profile" class="mobile-pill-link shrink-0 px-3 py-1 rounded-full text-[11px] font-bold bg-brand-blush/60 text-brand-navy border border-brand-railBorder transition">プロフィール</a>
+      <a href="#join" data-nav="join" class="mobile-pill-link shrink-0 px-3 py-1 rounded-full text-[11px] font-bold bg-brand-blush/60 text-brand-navy border border-brand-railBorder transition">入会案内</a>
+    </nav>
+
+    <!-- ハンバーガー展開ドロワー -->
+    <div id="mobile-dropdown" class="hidden border-t border-brand-railBorder bg-white px-5 py-4 shadow-lg">
+      <div class="grid grid-cols-2 gap-2.5 mb-4">
+        <a href="#greeting" class="mobile-drawer-link py-2.5 px-3 rounded-lg bg-slate-50 text-xs font-bold text-brand-navy hover:bg-brand-blush">ご挨拶</a>
+        <a href="#policy" class="mobile-drawer-link py-2.5 px-3 rounded-lg bg-slate-50 text-xs font-bold text-brand-navy hover:bg-brand-blush">3つのデジタル政策</a>
+        <a href="#activity" class="mobile-drawer-link py-2.5 px-3 rounded-lg bg-slate-50 text-xs font-bold text-brand-navy hover:bg-brand-blush">最新の活動記録</a>
+        <a href="#profile" class="mobile-drawer-link py-2.5 px-3 rounded-lg bg-slate-50 text-xs font-bold text-brand-navy hover:bg-brand-blush">プロフィール</a>
+      </div>
+      <a href="https://lin.ee/KselSpP" target="_blank" rel="noopener noreferrer"
+         class="leaf-btn w-full py-3 px-4 bg-brand-rose text-white text-xs font-bold flex items-center justify-center gap-2 shadow-sm">
+        <span>公式LINEをフォローして入会する</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       【PC版 1】左端：固定バーティカルナビゲーションレール（幅 88px・1024px以上）
+       小泉氏サイト右端の「縦書き肩書き・氏名＋正円ナビボタン列」を左端に配置
+       ===================================================================== -->
+  <aside aria-label="グローバルナビゲーション"
+         class="hidden lg:flex fixed left-0 top-0 z-40 w-[88px] h-screen bg-white border-r border-brand-railBorder flex-col items-center justify-between py-6 select-none">
+
+    <!-- 上部：縦書き肩書き（右列11px）＋ 氏名（左列26px） -->
+    <a href="#top" class="group flex flex-row-reverse items-start justify-center gap-1.5 pt-1 focus:outline-none" title="トップへ戻る">
+      <span class="vertical-rl text-[11px] font-bold text-brand-cobalt tracking-[0.14em] leading-none pt-0.5">
+        よしば文悟後援会（小松市）
+      </span>
+      <span class="vertical-rl font-serif font-extrabold text-[26px] text-brand-navy tracking-[0.22em] leading-none group-hover:text-brand-rose transition-colors">
+        吉柴文悟
+      </span>
+    </a>
+
+    <!-- 中央〜下部：正円の丸型ナビゲーションボタン（62px × 62px・間隔 12px） -->
+    <nav class="flex flex-col items-center gap-[12px] pb-2">
+      <a href="#greeting" data-nav="greeting" class="circle-nav-btn is-active">
+        <span>ご挨拶</span>
+      </a>
+      <a href="#policy" data-nav="policy" class="circle-nav-btn">
+        <span>3つの<br>政策</span>
+      </a>
+      <a href="#activity" data-nav="activity" class="circle-nav-btn">
+        <span>活動記録</span>
+      </a>
+      <a href="#profile" data-nav="profile" class="circle-nav-btn">
+        <span>プロ<br>フィール</span>
+      </a>
+      <a href="#join" data-nav="join" class="circle-nav-btn">
+        <span>入会案内</span>
+      </a>
+    </nav>
+  </aside>
+
+  <!-- =====================================================================
+       【モバイル版ファーストビュー ＆ PC版 3】右側：固定メインビジュアル領域
+       PC（1024px以上）: left: calc(88px + 372px) から右端まで画面約66〜68%を固定占有
+       本人画像（185A1322 moto.jpg）が右側に堂々と配置される設計
+       ===================================================================== -->
+  <section aria-label="メインビジュアル"
+           class="relative w-full h-[460px] sm:h-[540px] lg:fixed lg:top-0 lg:right-0 lg:left-[460px] lg:w-auto lg:h-screen hero-canvas-bg overflow-hidden select-none z-10">
+
+    <!-- 1. 本人ポートレート画像（右側に大きく堂々と配置・スタジオ背景と自然に馴染ませる） -->
+    <img
+      src="185A1322 moto.jpg"
+      alt="吉柴文悟（よしば文悟）ポートレート"
+      class="absolute inset-0 w-full h-full object-cover object-[88%_18%] sm:object-[85%_18%] lg:object-[right_20%] z-10"
+      onerror="this.onerror=null; this.src='https://placehold.co/1400x1000/EAECEF/003B82?text=YOSHIBA+BUNGO';"
+    >
+
+    <!-- 左側余白とスタジオ背景を滑らかに繋ぐソフトグラデーションベール（人物右側には被らない） -->
+    <div class="absolute inset-y-0 left-0 w-[62%] sm:w-[56%] lg:w-[54%] bg-gradient-to-r from-[#F7F8FA] via-[#F2F3F6]/90 to-transparent z-10 pointer-events-none"></div>
+
+    <!-- 2. 山野氏HPカラーの洗練された斜めブラッシュ＆幾何学アクセント装飾（左側〜背景のみ、顔・スーツには非干渉） -->
+    <svg class="absolute inset-y-0 left-0 h-full w-[58%] lg:w-[52%] z-10 pointer-events-none opacity-95"
+         viewBox="0 0 600 900" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="yamanoNavyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#003B82" stop-opacity="0.11"/>
+          <stop offset="65%" stop-color="#28559A" stop-opacity="0.06"/>
+          <stop offset="100%" stop-color="#28559A" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="yamanoRoseGrad" x1="0%" y1="100%" x2="90%" y2="0%">
+          <stop offset="0%" stop-color="#FCEBF0" stop-opacity="0.95"/>
+          <stop offset="55%" stop-color="#E05A8D" stop-opacity="0.12"/>
+          <stop offset="100%" stop-color="#FCEBF0" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="accentStrokeCobalt" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#28559A" stop-opacity="0.28"/>
+          <stop offset="100%" stop-color="#003B82" stop-opacity="0.04"/>
+        </linearGradient>
+        <linearGradient id="accentStrokeRose" x1="0%" y1="100%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#E05A8D" stop-opacity="0.45"/>
+          <stop offset="100%" stop-color="#E05A8D" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <!-- 上部〜左側のやわらかなコバルト斜めブラッシュ -->
+      <polygon points="0,0 430,0 210,900 0,900" fill="url(#yamanoNavyGrad)"/>
+      <!-- 下部〜中央寄りのソフトブラッシュピンク斜めレイヤー -->
+      <polygon points="0,340 340,120 170,900 0,900" fill="url(#yamanoRoseGrad)"/>
+      <!-- 凛とした斜めアクセントライン（濃紺・ローズピンク） -->
+      <line x1="395" y1="0" x2="155" y2="900" stroke="url(#accentStrokeCobalt)" stroke-width="2"/>
+      <line x1="315" y1="0" x2="95" y2="900" stroke="url(#accentStrokeRose)" stroke-width="3"/>
+    </svg>
+
+    <!-- 3. 縦書きメインキャッチコピー（人物の左横余白に力強く端正に配置） -->
+    <div class="relative z-20 h-full flex items-center pl-6 sm:pl-12 lg:pl-[9%] xl:pl-[12%] pb-14 sm:pb-16 lg:pb-12 pointer-events-none">
+      <div class="flex flex-row-reverse items-start gap-3 sm:gap-5 lg:gap-6 hero-text-halo">
+        <!-- メイン大見出し：やさしい町に。 -->
+        <h1 class="vertical-rl font-sans font-black text-brand-navy tracking-[0.14em] leading-none"
+            style="font-size: clamp(2.35rem, 4.2vw, 3.85rem);">
+          <span>やさしい町に</span><span class="text-brand-rose">。</span>
+        </h1>
+
+        <!-- 添え縦書きコピー：デジタル化を助ける -->
+        <div class="vertical-rl pt-3 sm:pt-5 pr-1.5 sm:pr-2.5 border-r-2 border-brand-rose/70">
+          <p class="font-sans font-bold text-brand-cobalt tracking-[0.22em] leading-none"
+             style="font-size: clamp(1.12rem, 1.8vw, 1.55rem);">
+            デジタル化を助ける
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. 左下固定：SNS＆公式LINEボックス（小泉氏サイトの左下白枠SNSカードと同デザインパターン） -->
+    <div class="absolute left-3 bottom-3 sm:left-6 sm:bottom-5 lg:left-7 lg:bottom-6 z-30 bg-white rounded-xl shadow-[0_8px_28px_rgba(0,59,130,0.14)] border border-brand-railBorder px-4 py-3 sm:px-5 sm:py-3.5">
+      <!-- 上段：YouTube / Instagram / Facebook / LINE のSVGアイコン列 -->
+      <div class="flex items-center justify-center gap-3.5 sm:gap-4 pb-2.5 border-b border-slate-100">
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@user-vt8sr7my1n/featured" target="_blank" rel="noopener noreferrer"
+           aria-label="公式YouTube" title="YouTube"
+           class="text-slate-700 hover:text-brand-rose transition-transform hover:scale-110">
+          <svg class="w-[22px] h-[22px]" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          </svg>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/yoshiba.bungo/" target="_blank" rel="noopener noreferrer"
+           aria-label="公式Instagram" title="Instagram"
+           class="text-slate-700 hover:text-brand-rose transition-transform hover:scale-110">
+          <svg class="w-[20px] h-[20px]" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/yoshiba.bungo" target="_blank" rel="noopener noreferrer"
+           aria-label="公式Facebook" title="Facebook"
+           class="text-slate-700 hover:text-brand-navy transition-transform hover:scale-110">
+          <svg class="w-[20px] h-[20px]" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+          </svg>
+        </a>
+
+        <!-- LINE -->
+        <a href="https://line.me/R/ti/p/@755ebjvm" target="_blank" rel="noopener noreferrer"
+           aria-label="公式LINEアカウント" title="LINE"
+           class="text-slate-700 hover:text-[#06C755] transition-transform hover:scale-110">
+          <svg class="w-[21px] h-[21px]" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- 下段：ローズピンクのミニバッジ＋太字リンク -->
+      <a href="https://lin.ee/KselSpP" target="_blank" rel="noopener noreferrer"
+         class="mt-2 flex items-center justify-center gap-2 group">
+        <span class="inline-flex items-center px-2 py-0.5 rounded bg-brand-rose text-white text-[10px] font-black tracking-wider group-hover:bg-brand-navy transition-colors">
+          公式LINE
+        </span>
+        <span class="text-[12px] font-bold text-brand-charcoal group-hover:text-brand-rose transition-colors">
+          / よしば文悟【公式】
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       【PC版 2】左側（ナビのすぐ右隣）：独立スクロールコンテンツカラム
+       PC（1024px以上）: margin-left: 88px、幅 372px（左端88px＋372px＝460px、画面の左約32%）
+       小泉氏サイトのエディトリアルな余白と13.5〜14px本文組版を忠実に再現
+       ===================================================================== -->
+  <main class="relative z-20 w-full lg:ml-[88px] lg:w-[372px] bg-white lg:border-r border-brand-border min-h-screen">
+
+    <!-- *******************************************************************
+         SECTION 1: ご挨拶 (#greeting)
+         ******************************************************************* -->
+    <section id="greeting" class="scroll-mt-24 lg:scroll-mt-0 px-8 sm:px-12 lg:px-[34px] pt-12 pb-12 border-b border-brand-border/70">
+      <!-- 小見出し（13px 太字 中央揃え ＋ 幅34px・高さ2px ライン） -->
+      <div class="text-center mb-6">
+        <p class="text-[13px] font-bold text-brand-charcoal tracking-widest">ご挨拶</p>
+        <span class="block w-[34px] h-[2px] bg-brand-navy mx-auto mt-2"></span>
+      </div>
+
+      <!-- 主見出し（26px〜27px 太字 濃紺 中央揃え） -->
+      <h2 class="text-[26px] font-black text-brand-navy text-center tracking-wider leading-snug mb-3">
+        やさしい町に<span class="text-brand-rose">。</span>
+      </h2>
+
+      <!-- サブリードコピー（13.5px 字間0.18em 中央揃え コバルト） -->
+      <p class="text-[13.5px] font-bold text-brand-cobalt text-center tracking-[0.18em] mb-8">
+        くらしを、デジタルで、支え合う。
+      </p>
+
+      <!-- 本文（13.75px / 行間1.96 / 1行約21〜23文字の美しい組版） -->
+      <div class="editorial-body space-y-5">
+        <p class="font-bold text-brand-navy">
+          「デジタルとは道具であって、人が使うことで活かされる。」
+        </p>
+        <p>
+          人と人との繋がりや直接顔の見えるコミュニケーションも大切にしながら、私の得意分野であるデジタルを市政に活用するお手伝いをさせていただきたいと思っております。
+        </p>
+        <p>
+          「デジタル超進化」された未来の小松市を目指して！
+        </p>
+      </div>
+    </section>
+
+    <!-- *******************************************************************
+         SECTION 2: 主要政策：3つのデジタル (#policy)
+         ******************************************************************* -->
+    <section id="policy" class="scroll-mt-24 lg:scroll-mt-0 px-8 sm:px-12 lg:px-[34px] py-12 border-b border-brand-border/70">
+      <div class="text-center mb-6">
+        <p class="text-[13px] font-bold text-brand-charcoal tracking-widest">主要政策</p>
+        <span class="block w-[34px] h-[2px] bg-brand-rose mx-auto mt-2"></span>
+      </div>
+
+      <h2 class="text-[25px] font-black text-brand-navy text-center tracking-wider leading-snug mb-2.5">
+        3つのデジタル
+      </h2>
+      <p class="text-[13px] font-bold text-brand-cobalt text-center tracking-[0.14em] mb-8">
+        誰ひとり取り残さない小松の街づくり
+      </p>
+
+      <div class="space-y-5">
+        <!-- 政策 01 -->
+        <article class="rounded-xl bg-brand-blush/55 border border-brand-railBorder p-5">
+          <div class="flex items-center gap-2.5 mb-2.5">
+            <span class="inline-flex items-center justify-center px-2 py-0.5 rounded bg-brand-cobalt text-white text-[11px] font-black tracking-wider">01</span>
+            <h3 class="text-[15.5px] font-black text-brand-navy tracking-wide">暮らし×デジタル</h3>
+          </div>
+          <p class="editorial-body">
+            2023年現在、小松市の人口は約10.6万人、2040年には約8.8万人、生産年齢人口は5.8万人から4.7万人に減少すると予想されています。人的資源が限られていく中、<strong class="text-brand-navy font-bold border-b-2 border-brand-rose/50">防災・行政手続き・交通インフラ・町単位のお知らせ</strong>などにデジタルを有効活用し、さらに暮らしやすい街づくりを進めます。
+          </p>
+        </article>
+
+        <!-- 政策 02 -->
+        <article class="rounded-xl bg-brand-blush/55 border border-brand-railBorder p-5">
+          <div class="flex items-center gap-2.5 mb-2.5">
+            <span class="inline-flex items-center justify-center px-2 py-0.5 rounded bg-brand-cobalt text-white text-[11px] font-black tracking-wider">02</span>
+            <h3 class="text-[15.5px] font-black text-brand-navy tracking-wide">教育×デジタル</h3>
+          </div>
+          <p class="editorial-body">
+            多様性の時代には個々のニーズに合わせた学習環境が求められています。GIGAスクール構想（1人1台端末環境）やすべての世代に向けたプログラミング教育の拡大・活用を目指し、<strong class="text-brand-navy font-bold border-b-2 border-brand-rose/50">学校に行けない未成年もデジタルによる環境整備で教育格差を解消</strong>します。
+          </p>
+        </article>
+
+        <!-- 政策 03 -->
+        <article class="rounded-xl bg-brand-blush/55 border border-brand-railBorder p-5">
+          <div class="flex items-center gap-2.5 mb-2.5">
+            <span class="inline-flex items-center justify-center px-2 py-0.5 rounded bg-brand-rose text-white text-[11px] font-black tracking-wider">03</span>
+            <h3 class="text-[15.5px] font-black text-brand-navy tracking-wide">シニア世代×デジタル</h3>
+          </div>
+          <p class="editorial-body">
+            小松市総人口における65歳以上の割合は約1/3です。ITに不慣れなご高齢の方にも<strong class="text-brand-navy font-bold border-b-2 border-brand-rose/50">優しくわかりやすいデジタル化</strong>を促進し、福祉にもデジタルを活用して安心で暮らしやすい環境を実現します。
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- *******************************************************************
+         SECTION 3: 活動記録 (#activity)
+         ******************************************************************* -->
+    <section id="activity" class="scroll-mt-24 lg:scroll-mt-0 px-8 sm:px-12 lg:px-[34px] py-12 border-b border-brand-border/70">
+      <div class="text-center mb-6">
+        <p class="text-[13px] font-bold text-brand-charcoal tracking-widest">活動記録</p>
+        <span class="block w-[34px] h-[2px] bg-brand-navy mx-auto mt-2"></span>
+      </div>
+
+      <h2 class="text-[25px] font-black text-brand-navy text-center tracking-wider leading-snug mb-7">
+        最新のレポート
+      </h2>
+
+      <!-- 記事リスト -->
+      <div class="divide-y divide-brand-railBorder border-t border-b border-brand-railBorder">
+        <!-- レポート 1 -->
+        <a href="https://bungo-yoshiba.com/blog/1186/" target="_blank" rel="noopener noreferrer"
+           class="block py-4 group">
+          <div class="flex items-center gap-2 mb-1.5">
+            <time datetime="2026-11-28" class="text-[12px] font-bold text-brand-rose tracking-wider">2026/11/28</time>
+            <span class="px-2 py-0.5 rounded-sm bg-brand-blush text-brand-rose text-[10.5px] font-bold">記録</span>
+          </div>
+          <h3 class="text-[13.5px] font-bold text-brand-navy group-hover:text-brand-rose leading-relaxed transition-colors">
+            町内会DX 体験＆意見交換会レポート：紙とデジタルのハイブリッドで「見守り」をどう守るか
+          </h3>
+        </a>
+
+        <!-- レポート 2 -->
+        <a href="https://bungo-yoshiba.com/blog/1183/" target="_blank" rel="noopener noreferrer"
+           class="block py-4 group">
+          <div class="flex items-center gap-2 mb-1.5">
+            <time datetime="2026-11-27" class="text-[12px] font-bold text-brand-rose tracking-wider">2026/11/27</time>
+            <span class="px-2 py-0.5 rounded-sm bg-brand-blush text-brand-rose text-[10.5px] font-bold">記録</span>
+          </div>
+          <h3 class="text-[13.5px] font-bold text-brand-navy group-hover:text-brand-rose leading-relaxed transition-colors flex items-center justify-between gap-2">
+            <span>令和8年9月議会振り返り</span>
+            <span class="text-brand-rose text-xs group-hover:translate-x-0.5 transition-transform">→</span>
+          </h3>
+        </a>
+
+        <!-- レポート 3 -->
+        <a href="https://bungo-yoshiba.com/blog/1180/" target="_blank" rel="noopener noreferrer"
+           class="block py-4 group">
+          <div class="flex items-center gap-2 mb-1.5">
+            <time datetime="2026-10-06" class="text-[12px] font-bold text-brand-rose tracking-wider">2026/10/06</time>
+            <span class="px-2 py-0.5 rounded-sm bg-brand-blush text-brand-rose text-[10.5px] font-bold">記録</span>
+          </div>
+          <h3 class="text-[13.5px] font-bold text-brand-navy group-hover:text-brand-rose leading-relaxed transition-colors flex items-center justify-between gap-2">
+            <span>令和8年6月議会振り返り</span>
+            <span class="text-brand-rose text-xs group-hover:translate-x-0.5 transition-transform">→</span>
+          </h3>
+        </a>
+
+        <!-- レポート 4 -->
+        <a href="https://bungo-yoshiba.com/blog/1178/" target="_blank" rel="noopener noreferrer"
+           class="block py-4 group">
+          <div class="flex items-center gap-2 mb-1.5">
+            <time datetime="2026-10-06" class="text-[12px] font-bold text-brand-rose tracking-wider">2026/10/06</time>
+            <span class="px-2 py-0.5 rounded-sm bg-brand-blush text-brand-rose text-[10.5px] font-bold">記録</span>
+          </div>
+          <h3 class="text-[13.5px] font-bold text-brand-navy group-hover:text-brand-rose leading-relaxed transition-colors flex items-center justify-between gap-2">
+            <span>令和8年3月議会振り返り</span>
+            <span class="text-brand-rose text-xs group-hover:translate-x-0.5 transition-transform">→</span>
+          </h3>
+        </a>
+      </div>
+
+      <!-- 過去アーカイブリンクピル -->
+      <div class="mt-6">
+        <p class="text-[11.5px] font-bold text-slate-500 mb-2.5 text-center">年別アーカイブ</p>
+        <div class="flex flex-wrap items-center justify-center gap-1.5">
+          <a href="https://bungo-yoshiba.com/activity/" target="_blank" rel="noopener noreferrer"
+             class="px-3 py-1 rounded-full bg-brand-cobalt hover:bg-brand-rose text-white text-[11.5px] font-bold transition-colors">2026</a>
+          <a href="https://bungo-yoshiba.com/activity-2025/" target="_blank" rel="noopener noreferrer"
+             class="px-3 py-1 rounded-full bg-slate-100 hover:bg-brand-blush text-brand-navy text-[11.5px] font-bold transition-colors">2025</a>
+          <a href="https://bungo-yoshiba.com/activity-2024/" target="_blank" rel="noopener noreferrer"
+             class="px-3 py-1 rounded-full bg-slate-100 hover:bg-brand-blush text-brand-navy text-[11.5px] font-bold transition-colors">2024</a>
+          <a href="https://bungo-yoshiba.com/activity-2023/" target="_blank" rel="noopener noreferrer"
+             class="px-3 py-1 rounded-full bg-slate-100 hover:bg-brand-blush text-brand-navy text-[11.5px] font-bold transition-colors">2023</a>
+          <a href="https://bungo-yoshiba.com/article/" target="_blank" rel="noopener noreferrer"
+             class="px-3.5 py-1 rounded-full border border-brand-rose text-brand-rose hover:bg-brand-rose hover:text-white text-[11.5px] font-bold transition-colors">記事一覧</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- *******************************************************************
+         SECTION 4: プロフィール (#profile)
+         小泉氏サイト2枚目画像のように、セクション冒頭に横幅いっぱいのビジュアル枠
+         ＋中央揃えの「プロフィール」小見出し＋氏名＋肩書き＋本文
+         ******************************************************************* -->
+    <section id="profile" class="scroll-mt-24 lg:scroll-mt-0 border-b border-brand-border/70">
+      <!-- 冒頭：カラム横幅いっぱいのビジュアル枠 -->
+      <div class="relative w-full h-[220px] bg-[#ECEEF2] overflow-hidden">
+        <img
+          src="185A1322 moto.jpg"
+          alt="吉柴文悟 プロフィールビジュアル"
+          class="w-full h-full object-cover object-[74%_20%]"
+          onerror="this.onerror=null; this.src='https://placehold.co/600x360/EAECEF/003B82?text=PROFILE';"
+        >
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-navy/80 via-brand-cobalt/45 to-transparent flex items-end p-5">
+          <div class="text-white">
+            <span class="inline-block px-2 py-0.5 rounded bg-brand-rose text-[10px] font-bold tracking-wider mb-1.5">KOMATSU × DX</span>
+            <p class="text-[13px] font-bold leading-snug tracking-wide">
+              地域の現場とデジタルを繋ぐ<br>架け橋として。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- プロフィール本文ブロック -->
+      <div class="px-8 sm:px-12 lg:px-[34px] py-11">
+        <div class="text-center mb-6">
+          <p class="text-[13px] font-bold text-brand-charcoal tracking-widest">プロフィール</p>
+          <span class="block w-[34px] h-[2px] bg-brand-navy mx-auto mt-2"></span>
+        </div>
+
+        <!-- 氏名・ふりがな・肩書き（小泉氏サイト2枚目と同バランスの中央揃え） -->
+        <div class="text-center mb-7">
+          <p class="text-[11px] font-bold text-brand-cobalt tracking-[0.2em] mb-1">よしば ぶんご</p>
+          <h2 class="text-[23px] font-black text-brand-navy tracking-widest leading-tight">
+            吉柴 文悟
+          </h2>
+          <p class="text-[12.5px] font-bold text-[#555555] mt-1.5">
+            よしば文悟サポーターズクラブ（小松市）
+          </p>
+        </div>
+
+        <!-- 経歴本文 -->
+        <p class="editorial-body mb-7">
+          1980（昭和55）年、石川県小松市北浅井町生まれ。苗代小学校、松陽中学校、小松高校卒業。プログラマーとしてIT関連企業に勤務後、2017年に東京から地元・北浅井町にUターンし、WEB制作会社「㈱ちょもらんま」を設立。
+        </p>
+
+        <!-- 現在の役職・地域活動リスト -->
+        <div class="bg-slate-50 rounded-xl p-4 border border-brand-railBorder">
+          <h3 class="text-[12.5px] font-black text-brand-navy tracking-wider mb-3 pb-2 border-b border-brand-railBorder flex items-center gap-2">
+            <span class="w-1.5 h-3.5 bg-brand-rose rounded-xs inline-block"></span>
+            <span>現在の役職・地域活動</span>
+          </h3>
+          <ul class="space-y-2 text-[13px] text-brand-body leading-relaxed">
+            <li class="flex items-start gap-2">
+              <span class="text-brand-rose font-bold">・</span>
+              <span>小松商工会議所青年部 デジタル推進委員会 委員長</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-brand-rose font-bold">・</span>
+              <span>石川県商工会議所青年部連合会 デジタル管理部 部長</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-brand-rose font-bold">・</span>
+              <span>小松市消防団 第7苗代分団 所属</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-brand-rose font-bold">・</span>
+              <span>北浅井町青壮年会 所属</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-brand-rose font-bold">・</span>
+              <span>苗代スポーツ少年団サッカークラブ コーチ</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="text-brand-rose font-bold">・</span>
+              <span>少年サッカー加賀地区トレセン コーチ</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- *******************************************************************
+         SECTION 5: サポーターズクラブ入会案内 (#join)
+         ソフトブラッシュピンク背景＋山野氏HP風右肩丸み＆リーフ型ローズピンクボタン
+         ******************************************************************* -->
+    <section id="join" class="scroll-mt-24 lg:scroll-mt-0 px-6 sm:px-10 lg:px-[26px] pt-11 pb-10">
+      <div class="bg-brand-blush organic-join-card p-6 sm:p-7 border border-brand-rose/20 shadow-xs">
+        <div class="text-center mb-5">
+          <p class="text-[13px] font-bold text-brand-charcoal tracking-widest">入会案内</p>
+          <span class="block w-[34px] h-[2px] bg-brand-rose mx-auto mt-2"></span>
+        </div>
+
+        <h2 class="text-[24px] font-black text-brand-navy text-center tracking-wider leading-snug mb-5">
+          サポーター募集
+        </h2>
+
+        <p class="editorial-body mb-6">
+          公式LINEをフォローし、必要事項をメッセージ送信していただくだけで入会が完了します。個人的な質問には<strong class="text-brand-navy font-bold">LINEチャットでお答えします！</strong>お気軽にご連絡ください。
+        </p>
+
+        <!-- ローズピンクの目立つ入会ボタン -->
+        <a href="https://lin.ee/KselSpP" target="_blank" rel="noopener noreferrer"
+           class="leaf-btn w-full py-3.5 px-4 bg-brand-rose hover:bg-brand-roseDark text-white text-[13.5px] font-black tracking-wide flex items-center justify-center gap-2 shadow-[0_6px_18px_rgba(224,90,141,0.38)] hover:shadow-[0_8px_22px_rgba(224,90,141,0.5)] transition-all hover:-translate-y-0.5 mb-5">
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
+          </svg>
+          <span>公式LINEをフォローして入会する</span>
+        </a>
+
+        <!-- 注意書き（11.5px #666） -->
+        <ul class="space-y-1.5 text-[11.5px] text-[#666666] leading-relaxed bg-white/75 rounded-lg p-3.5">
+          <li>※1. フォローしていることは他ユーザーには見えません</li>
+          <li>※2. ご入力情報へご連絡させて頂く場合がございます</li>
+          <li>※3. 返信メッセージは運営者のみが閲覧して対応致します</li>
+        </ul>
+      </div>
+
+      <!-- フッターコピーライト -->
+      <footer class="pt-9 pb-6 text-center">
+        <p class="text-[11.5px] font-medium text-slate-500 tracking-wider">
+          © よしば文悟サポーターズクラブ
+        </p>
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       スクロールカラム右下固定フローティング「↑」トップへ戻る丸ボタン
+       PC版ではスクロールカラムの右下（left: calc(88px + 372px - 54px) = 406px）にピタリと配置
+       ===================================================================== -->
+  <button id="back-to-top" aria-label="ページの先頭へ戻る" title="トップへ戻る"
+          class="fixed bottom-5 right-5 lg:right-auto lg:left-[404px] z-40 w-[40px] h-[40px] rounded-full bg-brand-cobalt hover:bg-brand-rose text-white shadow-md flex items-center justify-center opacity-0 pointer-events-none translate-y-2 transition-all duration-300">
+    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <!-- =====================================================================
+       JavaScript:
+       1. モバイルメニュー開閉
+       2. IntersectionObserverによる現在スクロール位置の丸ナビ＆ピルナビ連動
+       3. トップへ戻るフローティング丸ボタンの表示制御・スムーズスクロール
+       ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. モバイルハンバーガーメニュー開閉
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileDropdown = document.getElementById('mobile-dropdown');
+      const iconHamburger = document.getElementById('icon-hamburger');
+      const iconClose = document.getElementById('icon-close');
+      const drawerLinks = document.querySelectorAll('.mobile-drawer-link');
+
+      function setMobileMenu(open) {
+        if (!mobileToggle || !mobileDropdown) return;
+        mobileToggle.setAttribute('aria-expanded', String(open));
+        mobileDropdown.classList.toggle('hidden', !open);
+        iconHamburger.classList.toggle('hidden', open);
+        iconClose.classList.toggle('hidden', !open);
+      }
+
+      if (mobileToggle) {
+        mobileToggle.addEventListener('click', () => {
+          const isOpen = mobileToggle.getAttribute('aria-expanded') === 'true';
+          setMobileMenu(!isOpen);
+        });
+      }
+      drawerLinks.forEach(link => {
+        link.addEventListener('click', () => setMobileMenu(false));
+      });
+
+      // 2. スクロール位置連動の現在地ハイライト（左端正円ボタン ＆ モバイルピルナビ）
+      const sectionIds = ['greeting', 'policy', 'activity', 'profile', 'join'];
+      const sections = sectionIds.map(id => document.getElementById(id)).filter(Boolean);
+      const navButtons = document.querySelectorAll('[data-nav]');
+
+      function highlightNav(activeId) {
+        navButtons.forEach(btn => {
+          const isMatch = btn.getAttribute('data-nav') === activeId;
+          btn.classList.toggle('is-active', isMatch);
+        });
+      }
+
+      const sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            highlightNav(entry.target.id);
+          }
+        });
+      }, {
+        rootMargin: '-22% 0px -58% 0px',
+        threshold: 0
+      });
+
+      sections.forEach(section => sectionObserver.observe(section));
+
+      // 3. トップへ戻る丸ボタンの表示・クリック制御
+      const backToTopBtn = document.getElementById('back-to-top');
+
+      function updateBackToTopVisibility() {
+        if (!backToTopBtn) return;
+        if (window.scrollY > 220) {
+          backToTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-2');
+          backToTopBtn.classList.add('opacity-100', 'pointer-events-auto', 'translate-y-0');
+        } else {
+          backToTopBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-2');
+          backToTopBtn.classList.remove('opacity-100', 'pointer-events-auto', 'translate-y-0');
+        }
+      }
+
+      window.addEventListener('scroll', updateBackToTopVisibility, { passive: true });
+      updateBackToTopVisibility();
+
+      if (backToTopBtn) {
+        backToTopBtn.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+    });
+  </script>
+</body>
+</html>

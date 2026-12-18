@@ -210,17 +210,16 @@
   <!-- =====================================================================
        【モバイル版ファーストビュー ＆ PC版 3】右側：固定メインビジュアル領域
        PC（1024px以上）: left: calc(88px + 372px) から右端まで画面約66〜68%を固定占有
-       本人画像（185A1322 moto.jpg）が右側に堂々と配置される設計
+       本人画像（mv_yoshiba.png）が右側に堂々と配置される設計
        ===================================================================== -->
   <section aria-label="メインビジュアル"
            class="relative w-full h-[460px] sm:h-[540px] lg:fixed lg:top-0 lg:right-0 lg:left-[460px] lg:w-auto lg:h-screen hero-canvas-bg overflow-hidden select-none z-10">
 
-    <!-- 1. 本人ポートレート画像（右側に大きく堂々と配置・スタジオ背景と自然に馴染ませる） -->
+    <!-- 1. 本人ポートレート画像（透過PNGを右下に配置） -->
     <img
-      src="185A1322 moto.jpg"
+      src="assets/images/mv_yoshiba.png"
       alt="吉柴文悟（よしば文悟）ポートレート"
-      class="absolute inset-0 w-full h-full object-cover object-[88%_18%] sm:object-[85%_18%] lg:object-[right_20%] z-10"
-      onerror="this.onerror=null; this.src='https://placehold.co/1400x1000/EAECEF/003B82?text=YOSHIBA+BUNGO';"
+      class="absolute bottom-0 right-0 h-full w-auto max-w-[72%] sm:max-w-[65%] lg:max-w-[55%] object-contain object-bottom z-10"
     >
 
     <!-- 左側余白とスタジオ背景を滑らかに繋ぐソフトグラデーションベール（人物右側には被らない） -->
@@ -258,8 +257,14 @@
       <line x1="315" y1="0" x2="95" y2="900" stroke="url(#accentStrokeRose)" stroke-width="3"/>
     </svg>
 
+    <p aria-hidden="true"
+       class="absolute left-4 top-4 lg:left-[22%] lg:top-1/2 lg:-translate-y-1/2 z-20 whitespace-nowrap font-sans font-bold leading-none bg-gradient-to-r from-[#B8C9E6] to-brand-navy bg-clip-text text-transparent pointer-events-none"
+       style="font-size: clamp(1.1rem, 3vw, 3.5rem);">
+      YOSHIBA BUNGO
+    </p>
+
     <!-- 3. 縦書きメインキャッチコピー（人物の左横余白に力強く端正に配置） -->
-    <div class="relative z-20 h-full flex items-center pl-6 sm:pl-12 lg:pl-[9%] xl:pl-[12%] pb-14 sm:pb-16 lg:pb-12 pointer-events-none">
+    <div class="relative z-30 h-full flex items-center pl-6 sm:pl-12 lg:pl-[9%] xl:pl-[12%] pb-14 sm:pb-16 lg:pb-12 pointer-events-none">
       <div class="flex flex-row-reverse items-start gap-3 sm:gap-5 lg:gap-6 hero-text-halo">
         <!-- メイン大見出し：やさしい町に。 -->
         <h1 class="vertical-rl font-sans font-black text-brand-navy tracking-[0.14em] leading-none"
